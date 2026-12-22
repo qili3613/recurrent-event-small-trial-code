@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Testing recurrent-event rate ratios in small randomised trials and the limits of robust score intervals: a prespecified simulation study"
+authors:
+  - family-names: Li
+    given-names: Qingbin
+    orcid: "https://orcid.org/0009-0003-7882-1319"
+    affiliation: "University of Sydney"
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/qili3613/recurrent-event-small-trial-code"
+keywords:
+  - recurrent events
+  - robust score test
+  - small samples
+  - rate ratio
+  - rare diseases

@@ -1,0 +1,16 @@
+{
+  "title": "Code for: Testing recurrent-event rate ratios in small randomised trials and the limits of robust score intervals: a prespecified simulation study",
+  "upload_type": "software",
+  "description": "R code and stored results that reproduce the tables, figures and checks in the paper on tests and intervals for recurrent-event rate ratios in small randomised trials. The study compares 19 methods across 190 prespecified simulation scenarios and applies them to the chronic granulomatous disease trial data that ship with the R package survival.",
+  "creators": [
+    {
+      "name": "Li, Qingbin",
+      "affiliation": "University of Sydney",
+      "orcid": "0009-0003-7882-1319"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["recurrent events", "robust score test", "small samples", "rate ratio", "rare diseases"],
+  "version": "1.0.0"
+}

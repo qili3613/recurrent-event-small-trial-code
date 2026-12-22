@@ -1,0 +1,11 @@
+suppressPackageStartupMessages(library(here))
+source(here("R","core.R")); source(here("R","grid.R"))
+g <- build_grid(); s <- as.list(g[g$cell==101,])
+RNGkind("L'Ecuyer-CMRG"); set.seed(91101)
+res <- parallel::mclapply(1:4, function(w) {
+  set.seed(91101 + w)
+  t(replicate(5000, { d <- sim_data2(s); P <- cbind(d$x, replicate(1000, sample(d$x))); ps <- pois_stat(d$y, d$cens, P)
+    c(lo = mean(ps <= ps[1]) <= 0.025, hi = mean(ps >= ps[1]) <= 0.025) }))
+}, mc.cores = 4, mc.set.seed = FALSE)
+x <- do.call(rbind, res)
+cat("independent replicates", nrow(x), " lower", mean(x[,1]), " upper", mean(x[,2]), " two-sided", mean(x[,1] | x[,2]), " mcse", sqrt(.05*.95/nrow(x)), "\n")

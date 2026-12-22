@@ -1,0 +1,26 @@
+Design-stage upper bound on P(nonempty bounded score set), null, 30% dropout, variance 1.5
+n 16 m 2 method 6  p_g(M) 0.76990181  bound 5.307640%  omitted mass 2.07e-09
+n 16 m 2 method 17  p_g(M) 0.72069969  bound 7.813988%  omitted mass 2.07e-09
+n 20 m 2 method 6  p_g(M) 0.56876791  bound 18.597293%  omitted mass 1.49e-08
+n 20 m 2 method 17  p_g(M) 0.51594985  bound 23.431636%  omitted mass 1.49e-08
+n 30 m 2 method 6  p_g(M) 0.18936249  bound 65.713321%  omitted mass 8.22e-07
+n 30 m 2 method 17  p_g(M) 0.16624280  bound 69.515109%  omitted mass 8.22e-07
+n 40 m 2 method 6  p_g(M) 0.04899755  bound 90.440566%  omitted mass 1.82e-05
+n 40 m 2 method 17  p_g(M) 0.04245215  bound 91.689789%  omitted mass 1.82e-05
+n 16 m 8 method 6  p_g(M) 0.61911224  bound 14.520671%  omitted mass 1.88e-03
+n 16 m 8 method 17  p_g(M) 0.53462254  bound 21.670740%  omitted mass 1.88e-03
+n 20 m 8 method 6  p_g(M) 0.37876363  bound 38.594644%  omitted mass 6.47e-03
+n 20 m 8 method 17  p_g(M) 0.32016458  bound 46.218801%  omitted mass 6.47e-03
+
+Sparse 3:1 cell (n 20: 15 versus 5, m 0.5) structural availability limits
+  P(patient has zero events) 0.738021
+  P(positive total in both arms) 0.772852
+  P(at least 2 event-positive patients in each arm) 0.366390
+
+Joint NB population targets (common dispersion), m 8, variance 1.5
+  theta 1.0 s 1.5 q1 0.5 q0 0.1 | crude 0.94326241 joint NB 0.89291403 dispersion 1.52956701
+  theta 0.5 s 1.5 q1 0.5 q0 0.1 | crude 0.47163121 joint NB 0.45305910 dispersion 1.52330445
+  theta 0.5 s 1.5 q1 0.3 q0 0.3 | crude 0.50000000 joint NB 0.50456538 dispersion 1.52972426
+  theta 1.0 s 1.0 q1 0.5 q0 0.1 | crude 1.00000000 joint NB 1.00000000 dispersion 1.50000000
+
+Conditional ratio that makes the crude ratio 1 under 50% versus 10% dropout: 1.0601503759

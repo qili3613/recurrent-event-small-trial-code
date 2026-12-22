@@ -1,0 +1,11 @@
+type disconnected branch general pieces 2 
+          lower     upper
+[1,] 0.03248193 0.1085233
+[2,] 0.33718821 4.3788623
+bhat ratio 0.07401008 
+ratio 0.01 T 2.602571 
+ratio 0.05 T 1.274649 
+ratio 0.2 T -2.17749 
+ratio 1 T -1.875818 
+ratio 10 T -1.97929 
+tails 2.645751 -1.9897 

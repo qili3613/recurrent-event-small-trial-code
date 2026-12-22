@@ -1,0 +1,25 @@
+       stage                          status      n
+1  extension              arm with no events     83
+2       main              arm with no events   5128
+3  extension                      brnb error    508
+4       main                      brnb error  19166
+5       main         brnb guard: coefficient      2
+6  extension          brnb guard: dispersion     68
+7       main          brnb guard: dispersion   2806
+8  extension brnb guard: dispersion at start      5
+9       main brnb guard: dispersion at start    174
+10 extension              brnb not converged      3
+11      main              brnb not converged    224
+12 extension                              ok 119333
+13      main                              ok 752500
+    cell    n
+33    45 2670
+34    46 2612
+35    47 2373
+46    60 2282
+121  182 2229
+64    81 1598
+124  186 1236
+13    13 1099
+9      9  879
+1      1  797

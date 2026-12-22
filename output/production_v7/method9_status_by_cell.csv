@@ -1,0 +1,508 @@
+"stage","cell","status","n"
+"extension",1,"arm with no events",74
+"main",1,"arm with no events",51
+"extension",2,"arm with no events",1
+"extension",3,"arm with no events",7
+"main",3,"arm with no events",6
+"extension",5,"arm with no events",1
+"main",9,"arm with no events",24
+"main",11,"arm with no events",132
+"main",12,"arm with no events",2
+"main",13,"arm with no events",403
+"main",14,"arm with no events",51
+"main",15,"arm with no events",1
+"main",17,"arm with no events",104
+"main",18,"arm with no events",5
+"main",21,"arm with no events",47
+"main",22,"arm with no events",3
+"main",25,"arm with no events",2
+"main",48,"arm with no events",2
+"main",49,"arm with no events",13
+"main",52,"arm with no events",5
+"main",57,"arm with no events",1
+"main",60,"arm with no events",859
+"main",64,"arm with no events",1
+"main",68,"arm with no events",1
+"main",69,"arm with no events",1
+"main",70,"arm with no events",5
+"main",81,"arm with no events",483
+"main",83,"arm with no events",1
+"main",102,"arm with no events",30
+"main",111,"arm with no events",48
+"main",112,"arm with no events",9
+"main",115,"arm with no events",46
+"main",117,"arm with no events",143
+"main",118,"arm with no events",8
+"main",119,"arm with no events",259
+"main",120,"arm with no events",32
+"main",121,"arm with no events",12
+"main",123,"arm with no events",53
+"main",125,"arm with no events",126
+"main",126,"arm with no events",10
+"main",127,"arm with no events",4
+"main",129,"arm with no events",9
+"main",131,"arm with no events",46
+"main",132,"arm with no events",1
+"main",135,"arm with no events",3
+"main",137,"arm with no events",9
+"main",141,"arm with no events",1
+"main",157,"arm with no events",5
+"main",163,"arm with no events",57
+"main",165,"arm with no events",2
+"main",171,"arm with no events",1
+"main",182,"arm with no events",1121
+"main",184,"arm with no events",229
+"main",186,"arm with no events",561
+"main",188,"arm with no events",100
+"extension",1,"brnb error",310
+"main",1,"brnb error",263
+"extension",2,"brnb error",7
+"main",2,"brnb error",1
+"extension",3,"brnb error",167
+"main",3,"brnb error",94
+"extension",4,"brnb error",2
+"main",4,"brnb error",1
+"extension",5,"brnb error",14
+"main",5,"brnb error",13
+"extension",6,"brnb error",1
+"extension",7,"brnb error",5
+"main",7,"brnb error",3
+"extension",8,"brnb error",2
+"main",9,"brnb error",846
+"main",10,"brnb error",69
+"main",11,"brnb error",236
+"main",12,"brnb error",5
+"main",13,"brnb error",125
+"main",14,"brnb error",13
+"main",15,"brnb error",635
+"main",16,"brnb error",19
+"main",17,"brnb error",61
+"main",18,"brnb error",2
+"main",19,"brnb error",430
+"main",20,"brnb error",7
+"main",21,"brnb error",19
+"main",22,"brnb error",1
+"main",23,"brnb error",199
+"main",25,"brnb error",6
+"main",26,"brnb error",2
+"main",27,"brnb error",101
+"main",29,"brnb error",1
+"main",30,"brnb error",2
+"main",31,"brnb error",14
+"main",37,"brnb error",2
+"main",41,"brnb error",1
+"main",45,"brnb error",2670
+"main",46,"brnb error",2610
+"main",47,"brnb error",2372
+"main",48,"brnb error",2
+"main",49,"brnb error",2
+"main",50,"brnb error",5
+"main",51,"brnb error",5
+"main",52,"brnb error",8
+"main",54,"brnb error",8
+"main",55,"brnb error",17
+"main",56,"brnb error",6
+"main",57,"brnb error",2
+"main",59,"brnb error",4
+"main",60,"brnb error",1116
+"main",61,"brnb error",3
+"main",62,"brnb error",2
+"main",63,"brnb error",1
+"main",64,"brnb error",2
+"main",65,"brnb error",7
+"main",66,"brnb error",2
+"main",67,"brnb error",5
+"main",68,"brnb error",6
+"main",69,"brnb error",3
+"main",70,"brnb error",3
+"main",71,"brnb error",1
+"main",72,"brnb error",1
+"main",73,"brnb error",5
+"main",75,"brnb error",2
+"main",76,"brnb error",10
+"main",77,"brnb error",3
+"main",81,"brnb error",961
+"main",82,"brnb error",5
+"main",83,"brnb error",5
+"main",84,"brnb error",3
+"main",86,"brnb error",1
+"main",87,"brnb error",4
+"main",88,"brnb error",1
+"main",98,"brnb error",8
+"main",102,"brnb error",477
+"main",103,"brnb error",1
+"main",104,"brnb error",1
+"main",105,"brnb error",1
+"main",107,"brnb error",2
+"main",108,"brnb error",5
+"main",111,"brnb error",729
+"main",112,"brnb error",499
+"main",113,"brnb error",158
+"main",114,"brnb error",29
+"main",115,"brnb error",417
+"main",116,"brnb error",50
+"main",117,"brnb error",155
+"main",118,"brnb error",10
+"main",119,"brnb error",93
+"main",120,"brnb error",4
+"main",121,"brnb error",370
+"main",122,"brnb error",21
+"main",123,"brnb error",100
+"main",124,"brnb error",2
+"main",125,"brnb error",38
+"main",126,"brnb error",4
+"main",127,"brnb error",284
+"main",128,"brnb error",10
+"main",129,"brnb error",58
+"main",131,"brnb error",20
+"main",132,"brnb error",1
+"main",133,"brnb error",168
+"main",135,"brnb error",8
+"main",137,"brnb error",1
+"main",138,"brnb error",1
+"main",139,"brnb error",92
+"main",141,"brnb error",1
+"main",145,"brnb error",34
+"main",151,"brnb error",7
+"main",157,"brnb error",26
+"main",159,"brnb error",1
+"main",163,"brnb error",64
+"main",165,"brnb error",5
+"main",169,"brnb error",1
+"main",170,"brnb error",1
+"main",175,"brnb error",1
+"main",176,"brnb error",1
+"main",177,"brnb error",1
+"main",178,"brnb error",1
+"main",181,"brnb error",1
+"main",182,"brnb error",824
+"main",184,"brnb error",446
+"main",185,"brnb error",1
+"main",186,"brnb error",505
+"main",188,"brnb error",394
+"main",49,"brnb guard: coefficient",1
+"main",56,"brnb guard: coefficient",1
+"extension",1,"brnb guard: dispersion",56
+"main",1,"brnb guard: dispersion",38
+"extension",2,"brnb guard: dispersion",1
+"extension",3,"brnb guard: dispersion",9
+"main",3,"brnb guard: dispersion",5
+"extension",4,"brnb guard: dispersion",1
+"extension",5,"brnb guard: dispersion",1
+"main",5,"brnb guard: dispersion",1
+"main",9,"brnb guard: dispersion",8
+"main",11,"brnb guard: dispersion",81
+"main",12,"brnb guard: dispersion",10
+"main",13,"brnb guard: dispersion",530
+"main",14,"brnb guard: dispersion",215
+"main",15,"brnb guard: dispersion",1
+"main",17,"brnb guard: dispersion",188
+"main",18,"brnb guard: dispersion",36
+"main",21,"brnb guard: dispersion",78
+"main",22,"brnb guard: dispersion",13
+"main",25,"brnb guard: dispersion",13
+"main",26,"brnb guard: dispersion",1
+"main",29,"brnb guard: dispersion",3
+"main",48,"brnb guard: dispersion",2
+"main",49,"brnb guard: dispersion",3
+"main",60,"brnb guard: dispersion",266
+"main",62,"brnb guard: dispersion",1
+"main",68,"brnb guard: dispersion",1
+"main",70,"brnb guard: dispersion",1
+"main",81,"brnb guard: dispersion",139
+"main",102,"brnb guard: dispersion",4
+"main",111,"brnb guard: dispersion",10
+"main",112,"brnb guard: dispersion",3
+"main",115,"brnb guard: dispersion",11
+"main",117,"brnb guard: dispersion",73
+"main",118,"brnb guard: dispersion",6
+"main",119,"brnb guard: dispersion",260
+"main",120,"brnb guard: dispersion",123
+"main",121,"brnb guard: dispersion",2
+"main",123,"brnb guard: dispersion",27
+"main",125,"brnb guard: dispersion",111
+"main",126,"brnb guard: dispersion",19
+"main",129,"brnb guard: dispersion",3
+"main",131,"brnb guard: dispersion",53
+"main",132,"brnb guard: dispersion",9
+"main",137,"brnb guard: dispersion",10
+"main",144,"brnb guard: dispersion",1
+"main",157,"brnb guard: dispersion",3
+"main",163,"brnb guard: dispersion",5
+"main",182,"brnb guard: dispersion",242
+"main",184,"brnb guard: dispersion",18
+"main",186,"brnb guard: dispersion",150
+"main",188,"brnb guard: dispersion",29
+"extension",1,"brnb guard: dispersion at start",1
+"main",1,"brnb guard: dispersion at start",2
+"extension",2,"brnb guard: dispersion at start",1
+"main",3,"brnb guard: dispersion at start",1
+"extension",4,"brnb guard: dispersion at start",2
+"extension",6,"brnb guard: dispersion at start",1
+"main",11,"brnb guard: dispersion at start",1
+"main",13,"brnb guard: dispersion at start",8
+"main",14,"brnb guard: dispersion at start",9
+"main",17,"brnb guard: dispersion at start",12
+"main",18,"brnb guard: dispersion at start",1
+"main",21,"brnb guard: dispersion at start",13
+"main",22,"brnb guard: dispersion at start",1
+"main",25,"brnb guard: dispersion at start",6
+"main",26,"brnb guard: dispersion at start",2
+"main",29,"brnb guard: dispersion at start",1
+"main",30,"brnb guard: dispersion at start",1
+"main",36,"brnb guard: dispersion at start",1
+"main",48,"brnb guard: dispersion at start",1
+"main",56,"brnb guard: dispersion at start",5
+"main",60,"brnb guard: dispersion at start",11
+"main",64,"brnb guard: dispersion at start",1
+"main",65,"brnb guard: dispersion at start",2
+"main",78,"brnb guard: dispersion at start",1
+"main",81,"brnb guard: dispersion at start",10
+"main",82,"brnb guard: dispersion at start",1
+"main",98,"brnb guard: dispersion at start",1
+"main",102,"brnb guard: dispersion at start",8
+"main",104,"brnb guard: dispersion at start",1
+"main",108,"brnb guard: dispersion at start",1
+"main",119,"brnb guard: dispersion at start",4
+"main",120,"brnb guard: dispersion at start",2
+"main",125,"brnb guard: dispersion at start",5
+"main",126,"brnb guard: dispersion at start",5
+"main",131,"brnb guard: dispersion at start",4
+"main",132,"brnb guard: dispersion at start",2
+"main",137,"brnb guard: dispersion at start",7
+"main",138,"brnb guard: dispersion at start",2
+"main",143,"brnb guard: dispersion at start",1
+"main",163,"brnb guard: dispersion at start",1
+"main",175,"brnb guard: dispersion at start",1
+"main",182,"brnb guard: dispersion at start",13
+"main",184,"brnb guard: dispersion at start",8
+"main",186,"brnb guard: dispersion at start",4
+"main",188,"brnb guard: dispersion at start",13
+"extension",1,"brnb not converged",2
+"extension",3,"brnb not converged",1
+"main",9,"brnb not converged",1
+"main",11,"brnb not converged",10
+"main",12,"brnb not converged",4
+"main",13,"brnb not converged",33
+"main",14,"brnb not converged",26
+"main",15,"brnb not converged",1
+"main",17,"brnb not converged",5
+"main",19,"brnb not converged",1
+"main",31,"brnb not converged",1
+"main",46,"brnb not converged",2
+"main",47,"brnb not converged",1
+"main",48,"brnb not converged",1
+"main",49,"brnb not converged",2
+"main",60,"brnb not converged",30
+"main",81,"brnb not converged",5
+"main",111,"brnb not converged",2
+"main",115,"brnb not converged",2
+"main",117,"brnb not converged",12
+"main",119,"brnb not converged",26
+"main",120,"brnb not converged",7
+"main",123,"brnb not converged",1
+"main",125,"brnb not converged",2
+"main",126,"brnb not converged",1
+"main",131,"brnb not converged",1
+"main",182,"brnb not converged",29
+"main",184,"brnb not converged",1
+"main",186,"brnb not converged",16
+"main",188,"brnb not converged",1
+"extension",1,"ok",14557
+"main",1,"ok",9646
+"extension",2,"ok",14990
+"main",2,"ok",9999
+"extension",3,"ok",14816
+"main",3,"ok",9894
+"extension",4,"ok",14995
+"main",4,"ok",9999
+"extension",5,"ok",14984
+"main",5,"ok",9986
+"extension",6,"ok",14998
+"main",6,"ok",10000
+"extension",7,"ok",14995
+"main",7,"ok",9997
+"extension",8,"ok",14998
+"main",8,"ok",10000
+"main",9,"ok",4121
+"main",10,"ok",4931
+"main",11,"ok",4540
+"main",12,"ok",4979
+"main",13,"ok",3901
+"main",14,"ok",4686
+"main",15,"ok",4362
+"main",16,"ok",4981
+"main",17,"ok",4630
+"main",18,"ok",4956
+"main",19,"ok",4569
+"main",20,"ok",4993
+"main",21,"ok",4843
+"main",22,"ok",4982
+"main",23,"ok",4801
+"main",24,"ok",5000
+"main",25,"ok",4973
+"main",26,"ok",4995
+"main",27,"ok",4899
+"main",28,"ok",5000
+"main",29,"ok",4995
+"main",30,"ok",4997
+"main",31,"ok",4985
+"main",32,"ok",5000
+"main",33,"ok",5000
+"main",34,"ok",5000
+"main",35,"ok",5000
+"main",36,"ok",4999
+"main",37,"ok",4998
+"main",38,"ok",5000
+"main",39,"ok",5000
+"main",40,"ok",5000
+"main",41,"ok",4999
+"main",42,"ok",5000
+"main",43,"ok",5000
+"main",44,"ok",5000
+"main",45,"ok",2330
+"main",46,"ok",2388
+"main",47,"ok",2627
+"main",48,"ok",4992
+"main",49,"ok",4979
+"main",50,"ok",4995
+"main",51,"ok",4995
+"main",52,"ok",4987
+"main",53,"ok",5000
+"main",54,"ok",4992
+"main",55,"ok",4983
+"main",56,"ok",4988
+"main",57,"ok",4997
+"main",58,"ok",5000
+"main",59,"ok",4996
+"main",60,"ok",2718
+"main",61,"ok",4997
+"main",62,"ok",4997
+"main",63,"ok",4999
+"main",64,"ok",4996
+"main",65,"ok",4991
+"main",66,"ok",4998
+"main",67,"ok",4995
+"main",68,"ok",4992
+"main",69,"ok",4996
+"main",70,"ok",4991
+"main",71,"ok",4999
+"main",72,"ok",4999
+"main",73,"ok",4995
+"main",74,"ok",5000
+"main",75,"ok",4998
+"main",76,"ok",4990
+"main",77,"ok",4997
+"main",78,"ok",4999
+"main",79,"ok",5000
+"main",80,"ok",5000
+"main",81,"ok",3402
+"main",82,"ok",4994
+"main",83,"ok",4994
+"main",84,"ok",4997
+"main",85,"ok",5000
+"main",86,"ok",4999
+"main",87,"ok",4996
+"main",88,"ok",4999
+"main",89,"ok",5000
+"main",90,"ok",5000
+"main",91,"ok",5000
+"main",92,"ok",5000
+"main",93,"ok",5000
+"main",94,"ok",5000
+"main",95,"ok",5000
+"main",96,"ok",5000
+"main",97,"ok",5000
+"main",98,"ok",4991
+"main",99,"ok",5000
+"main",100,"ok",5000
+"main",101,"ok",5000
+"main",102,"ok",4481
+"main",103,"ok",4999
+"main",104,"ok",4998
+"main",105,"ok",4999
+"main",106,"ok",5000
+"main",107,"ok",4998
+"main",108,"ok",4994
+"main",109,"ok",5000
+"main",110,"ok",5000
+"main",111,"ok",4211
+"main",112,"ok",4489
+"main",113,"ok",4842
+"main",114,"ok",4971
+"main",115,"ok",1524
+"main",116,"ok",1950
+"main",117,"ok",1617
+"main",118,"ok",1976
+"main",119,"ok",1358
+"main",120,"ok",1832
+"main",121,"ok",1616
+"main",122,"ok",1979
+"main",123,"ok",1819
+"main",124,"ok",1998
+"main",125,"ok",1718
+"main",126,"ok",1961
+"main",127,"ok",1712
+"main",128,"ok",1990
+"main",129,"ok",1930
+"main",130,"ok",2000
+"main",131,"ok",1876
+"main",132,"ok",1987
+"main",133,"ok",1832
+"main",134,"ok",2000
+"main",135,"ok",1989
+"main",136,"ok",2000
+"main",137,"ok",1973
+"main",138,"ok",1997
+"main",139,"ok",1908
+"main",140,"ok",2000
+"main",141,"ok",1998
+"main",142,"ok",2000
+"main",143,"ok",1999
+"main",144,"ok",1999
+"main",145,"ok",1966
+"main",146,"ok",2000
+"main",147,"ok",2000
+"main",148,"ok",2000
+"main",149,"ok",2000
+"main",150,"ok",2000
+"main",151,"ok",1993
+"main",152,"ok",2000
+"main",153,"ok",2000
+"main",154,"ok",2000
+"main",155,"ok",2000
+"main",156,"ok",2000
+"main",157,"ok",1966
+"main",158,"ok",2000
+"main",159,"ok",1999
+"main",160,"ok",2000
+"main",161,"ok",2000
+"main",162,"ok",2000
+"main",163,"ok",1873
+"main",164,"ok",2000
+"main",165,"ok",1993
+"main",166,"ok",2000
+"main",167,"ok",2000
+"main",168,"ok",2000
+"main",169,"ok",1999
+"main",170,"ok",1999
+"main",171,"ok",1999
+"main",172,"ok",2000
+"main",173,"ok",2000
+"main",174,"ok",2000
+"main",175,"ok",1998
+"main",176,"ok",1999
+"main",177,"ok",1999
+"main",178,"ok",1999
+"main",179,"ok",2000
+"main",180,"ok",2000
+"main",181,"ok",4999
+"main",182,"ok",2771
+"main",183,"ok",5000
+"main",184,"ok",4298
+"main",185,"ok",1999
+"main",186,"ok",764
+"main",187,"ok",2000
+"main",188,"ok",1463
+"main",189,"ok",5000
+"main",190,"ok",5000

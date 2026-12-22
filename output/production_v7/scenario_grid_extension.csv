@@ -1,0 +1,191 @@
+"block","n","ptrt","mu","shape","frailty","nu1","nu0","rr","drop1","drop0","droptype","entry","death","kappa","delta","brnb","reps","type","cell","seed","ext_seed","truth","target_nb","target_crude","nb_target_known","crude_target_known","changing_risk"
+"decision",16,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",1,20290001,20290001,1,1,1,TRUE,TRUE,TRUE
+"decision",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",2,20290002,20290002,1,1,1,TRUE,TRUE,TRUE
+"decision",20,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",3,20290003,20290003,1,1,1,TRUE,TRUE,TRUE
+"decision",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",4,20290004,20290004,1,1,1,TRUE,TRUE,TRUE
+"decision",30,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",5,20290005,20290005,1,1,1,TRUE,TRUE,TRUE
+"decision",30,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",6,20290006,20290006,1,1,1,TRUE,TRUE,TRUE
+"decision",40,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",7,20290007,20290007,1,1,1,TRUE,TRUE,TRUE
+"decision",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",8,20290008,20290008,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",9,20290009,20290009,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",10,20290010,20290010,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",11,20290011,20290011,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",12,20290012,20290012,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",13,20290013,20290013,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",14,20290014,20290014,1,1,1,TRUE,TRUE,TRUE
+"core",16,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",15,20290015,20290015,1,1,1,TRUE,TRUE,TRUE
+"core",16,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",16,20290016,20290016,1,1,1,TRUE,TRUE,TRUE
+"core",16,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",17,20290017,20290017,1,1,1,TRUE,TRUE,TRUE
+"core",16,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",18,20290018,20290018,1,1,1,TRUE,TRUE,TRUE
+"core",20,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",19,20290019,20290019,1,1,1,TRUE,TRUE,TRUE
+"core",20,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",20,20290020,20290020,1,1,1,TRUE,TRUE,TRUE
+"core",20,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",21,20290021,20290021,1,1,1,TRUE,TRUE,TRUE
+"core",20,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",22,20290022,20290022,1,1,1,TRUE,TRUE,TRUE
+"core",30,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",23,20290023,20290023,1,1,1,TRUE,TRUE,TRUE
+"core",30,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",24,20290024,20290024,1,1,1,TRUE,TRUE,TRUE
+"core",30,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",25,20290025,20290025,1,1,1,TRUE,TRUE,TRUE
+"core",30,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",26,20290026,20290026,1,1,1,TRUE,TRUE,TRUE
+"core",40,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",27,20290027,20290027,1,1,1,TRUE,TRUE,TRUE
+"core",40,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",28,20290028,20290028,1,1,1,TRUE,TRUE,TRUE
+"core",40,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",29,20290029,20290029,1,1,1,TRUE,TRUE,TRUE
+"core",40,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",30,20290030,20290030,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",31,20290031,20290031,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",32,20290032,20290032,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",33,20290033,20290033,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",34,20290034,20290034,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",35,20290035,20290035,1,1,1,TRUE,TRUE,TRUE
+"core",60,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",36,20290036,20290036,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,2,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",37,20290037,20290037,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,8,1.5,"gamma",0.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",38,20290038,20290038,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",39,20290039,20290039,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",40,20290040,20290040,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,2,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",41,20290041,20290041,1,1,1,TRUE,TRUE,TRUE
+"core",100,0.5,8,1.5,"gamma",3,3,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",42,20290042,20290042,1,1,1,TRUE,TRUE,TRUE
+"core",150,0.5,2,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",43,20290043,20290043,1,1,1,TRUE,TRUE,TRUE
+"core",150,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",44,20290044,20290044,1,1,1,TRUE,TRUE,TRUE
+"core",12,0.5,8,1.5,"none",0,0,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",45,20290045,20290045,1,1,1,TRUE,TRUE,TRUE
+"core",20,0.5,8,1.5,"none",0,0,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",46,20290046,20290046,1,1,1,TRUE,TRUE,TRUE
+"core",40,0.5,8,1.5,"none",0,0,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",47,20290047,20290047,1,1,1,TRUE,TRUE,TRUE
+"alloc 2:1",16,0.666666666666667,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",48,20290048,20290048,1,1,1,TRUE,TRUE,TRUE
+"alloc 3:1",16,0.75,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",49,20290049,20290049,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 0.5",16,0.5,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",50,20290050,20290050,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 1.5",16,0.5,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",51,20290051,20290051,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 0.5",16,0.666666666666667,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",52,20290052,20290052,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 1.5",16,0.666666666666667,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",53,20290053,20290053,1,1,1,TRUE,TRUE,TRUE
+"lognormal frailty",16,0.5,8,1.5,"lognormal",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",54,20290054,20290054,1,1,1,TRUE,TRUE,TRUE
+"two-point frailty",16,0.5,8,1.5,"twopoint",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",55,20290055,20290055,1,1,1,TRUE,TRUE,TRUE
+"decreasing baseline",16,0.5,8,0.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",56,20290056,20290056,1,1,1,TRUE,TRUE,TRUE
+"constant baseline",16,0.5,8,1,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",57,20290057,20290057,1,1,1,TRUE,TRUE,TRUE
+"constant baseline, no dropout",16,0.5,8,1,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",58,20290058,20290058,1,1,1,TRUE,TRUE,FALSE
+"increasing baseline, no dropout",16,0.5,8,1.5,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",59,20290059,20290059,1,1,1,TRUE,TRUE,FALSE
+"sparse events m 0.5",16,0.5,0.5,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",60,20290060,20290060,1,1,1,TRUE,TRUE,TRUE
+"dense events m 30",16,0.5,30,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",61,20290061,20290061,1,1,1,TRUE,TRUE,TRUE
+"dropout 50%",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.5,"uniform","none",0,0,0,TRUE,15000,"sim",62,20290062,20290062,1,1,1,TRUE,TRUE,TRUE
+"early-heavy dropout",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"early","none",0,0,0,TRUE,15000,"sim",63,20290063,20290063,1,1,1,TRUE,TRUE,TRUE
+"unequal dropout",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",64,20290064,20290064,1,0.89291403409,0.94326241135,TRUE,TRUE,TRUE
+"staggered entry",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","staggered",0,0,0,TRUE,15000,"sim",65,20290065,20290065,1,1,1,TRUE,TRUE,TRUE
+"event dependence",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,1,0,TRUE,15000,"sim",66,20290066,20290066,1,1,1,TRUE,TRUE,TRUE
+"refractory period",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0.02,TRUE,15000,"sim",67,20290067,20290067,1,1,1,TRUE,TRUE,TRUE
+"terminal event",16,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0.3,0,0,TRUE,15000,"sim",68,20290068,20290068,1,1,1,TRUE,TRUE,TRUE
+"alloc 2:1",20,0.666666666666667,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",69,20290069,20290069,1,1,1,TRUE,TRUE,TRUE
+"alloc 3:1",20,0.75,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",70,20290070,20290070,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 0.5",20,0.5,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",71,20290071,20290071,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 1.5",20,0.5,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",72,20290072,20290072,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 0.5",20,0.666666666666667,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",73,20290073,20290073,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 1.5",20,0.666666666666667,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",74,20290074,20290074,1,1,1,TRUE,TRUE,TRUE
+"lognormal frailty",20,0.5,8,1.5,"lognormal",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",75,20290075,20290075,1,1,1,TRUE,TRUE,TRUE
+"two-point frailty",20,0.5,8,1.5,"twopoint",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",76,20290076,20290076,1,1,1,TRUE,TRUE,TRUE
+"decreasing baseline",20,0.5,8,0.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",77,20290077,20290077,1,1,1,TRUE,TRUE,TRUE
+"constant baseline",20,0.5,8,1,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",78,20290078,20290078,1,1,1,TRUE,TRUE,TRUE
+"constant baseline, no dropout",20,0.5,8,1,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",79,20290079,20290079,1,1,1,TRUE,TRUE,FALSE
+"increasing baseline, no dropout",20,0.5,8,1.5,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",80,20290080,20290080,1,1,1,TRUE,TRUE,FALSE
+"sparse events m 0.5",20,0.5,0.5,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",81,20290081,20290081,1,1,1,TRUE,TRUE,TRUE
+"dense events m 30",20,0.5,30,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",82,20290082,20290082,1,1,1,TRUE,TRUE,TRUE
+"dropout 50%",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.5,"uniform","none",0,0,0,TRUE,15000,"sim",83,20290083,20290083,1,1,1,TRUE,TRUE,TRUE
+"early-heavy dropout",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"early","none",0,0,0,TRUE,15000,"sim",84,20290084,20290084,1,1,1,TRUE,TRUE,TRUE
+"unequal dropout",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",85,20290085,20290085,1,0.89291403409,0.94326241135,TRUE,TRUE,TRUE
+"staggered entry",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","staggered",0,0,0,TRUE,15000,"sim",86,20290086,20290086,1,1,1,TRUE,TRUE,TRUE
+"event dependence",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,1,0,TRUE,15000,"sim",87,20290087,20290087,1,1,1,TRUE,TRUE,TRUE
+"refractory period",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0.02,TRUE,15000,"sim",88,20290088,20290088,1,1,1,TRUE,TRUE,TRUE
+"terminal event",20,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0.3,0,0,TRUE,15000,"sim",89,20290089,20290089,1,1,1,TRUE,TRUE,TRUE
+"alloc 2:1",40,0.666666666666667,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",90,20290090,20290090,1,1,1,TRUE,TRUE,TRUE
+"alloc 3:1",40,0.75,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",91,20290091,20290091,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 0.5",40,0.5,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",92,20290092,20290092,1,1,1,TRUE,TRUE,TRUE
+"unequal heterogeneity, experimental 1.5",40,0.5,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",93,20290093,20290093,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 0.5",40,0.666666666666667,8,1.5,"gamma",0.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",94,20290094,20290094,1,1,1,TRUE,TRUE,TRUE
+"2:1 and unequal heterogeneity, experimental 1.5",40,0.666666666666667,8,1.5,"gamma",1.5,0.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",95,20290095,20290095,1,1,1,TRUE,TRUE,TRUE
+"lognormal frailty",40,0.5,8,1.5,"lognormal",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",96,20290096,20290096,1,1,1,TRUE,TRUE,TRUE
+"two-point frailty",40,0.5,8,1.5,"twopoint",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",97,20290097,20290097,1,1,1,TRUE,TRUE,TRUE
+"decreasing baseline",40,0.5,8,0.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",98,20290098,20290098,1,1,1,TRUE,TRUE,TRUE
+"constant baseline",40,0.5,8,1,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",99,20290099,20290099,1,1,1,TRUE,TRUE,TRUE
+"constant baseline, no dropout",40,0.5,8,1,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",100,20290100,20290100,1,1,1,TRUE,TRUE,FALSE
+"increasing baseline, no dropout",40,0.5,8,1.5,"gamma",1.5,1.5,1,0,0,"uniform","none",0,0,0,TRUE,15000,"sim",101,20290101,20290101,1,1,1,TRUE,TRUE,FALSE
+"sparse events m 0.5",40,0.5,0.5,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",102,20290102,20290102,1,1,1,TRUE,TRUE,TRUE
+"dense events m 30",40,0.5,30,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",103,20290103,20290103,1,1,1,TRUE,TRUE,TRUE
+"dropout 50%",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.5,"uniform","none",0,0,0,TRUE,15000,"sim",104,20290104,20290104,1,1,1,TRUE,TRUE,TRUE
+"early-heavy dropout",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"early","none",0,0,0,TRUE,15000,"sim",105,20290105,20290105,1,1,1,TRUE,TRUE,TRUE
+"unequal dropout",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",106,20290106,20290106,1,0.89291403409,0.94326241135,TRUE,TRUE,TRUE
+"staggered entry",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","staggered",0,0,0,TRUE,15000,"sim",107,20290107,20290107,1,1,1,TRUE,TRUE,TRUE
+"event dependence",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,1,0,TRUE,15000,"sim",108,20290108,20290108,1,1,1,TRUE,TRUE,TRUE
+"refractory period",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0.02,TRUE,15000,"sim",109,20290109,20290109,1,1,1,TRUE,TRUE,TRUE
+"terminal event",40,0.5,8,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0.3,0,0,TRUE,15000,"sim",110,20290110,20290110,1,1,1,TRUE,TRUE,TRUE
+"CGD resampling",16,0.5,NA,1,"empirical",NA,NA,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"cgd",111,20290111,20290111,1,1,1,TRUE,TRUE,TRUE
+"CGD resampling",20,0.5,NA,1,"empirical",NA,NA,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"cgd",112,20290112,20290112,1,1,1,TRUE,TRUE,TRUE
+"CGD resampling",30,0.5,NA,1,"empirical",NA,NA,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"cgd",113,20290113,20290113,1,1,1,TRUE,TRUE,TRUE
+"CGD resampling",40,0.5,NA,1,"empirical",NA,NA,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"cgd",114,20290114,20290114,1,1,1,TRUE,TRUE,TRUE
+"power",12,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",115,20290115,20290115,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",12,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",116,20290116,20290116,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",12,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",117,20290117,20290117,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",12,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",118,20290118,20290118,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",12,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",119,20290119,20290119,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",12,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",120,20290120,20290120,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",121,20290121,20290121,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",122,20290122,20290122,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",123,20290123,20290123,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",124,20290124,20290124,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",125,20290125,20290125,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",16,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",126,20290126,20290126,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",127,20290127,20290127,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",128,20290128,20290128,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",129,20290129,20290129,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",130,20290130,20290130,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",131,20290131,20290131,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",132,20290132,20290132,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",133,20290133,20290133,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",134,20290134,20290134,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",135,20290135,20290135,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",136,20290136,20290136,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",137,20290137,20290137,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",30,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",138,20290138,20290138,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",139,20290139,20290139,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",140,20290140,20290140,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",141,20290141,20290141,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",142,20290142,20290142,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",143,20290143,20290143,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",40,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",144,20290144,20290144,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",145,20290145,20290145,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",146,20290146,20290146,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",147,20290147,20290147,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",148,20290148,20290148,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",149,20290149,20290149,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",60,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",150,20290150,20290150,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,2,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",151,20290151,20290151,0.5,0.50255022,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,8,1.5,"gamma",0.5,0.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",152,20290152,20290152,0.5,0.504443014,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,2,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",153,20290153,20290153,0.5,0.5041394483,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",154,20290154,20290154,0.5,0.5045653848,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,2,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",155,20290155,20290155,0.5,0.5046616475,0.5,TRUE,TRUE,TRUE
+"power",100,0.5,8,1.5,"gamma",3,3,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",156,20290156,20290156,0.5,0.5039689669,0.5,TRUE,TRUE,TRUE
+"power",20,0.5,2,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",157,20290157,20290157,0.8,0.8022612044,0.8,TRUE,TRUE,TRUE
+"power",20,0.5,8,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",158,20290158,20290158,0.8,0.8022705182,0.8,TRUE,TRUE,TRUE
+"power",40,0.5,2,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",159,20290159,20290159,0.8,0.8022612044,0.8,TRUE,TRUE,TRUE
+"power",40,0.5,8,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",160,20290160,20290160,0.8,0.8022705182,0.8,TRUE,TRUE,TRUE
+"power",100,0.5,2,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",161,20290161,20290161,0.8,0.8022612044,0.8,TRUE,TRUE,TRUE
+"power",100,0.5,8,1.5,"gamma",1.5,1.5,0.8,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",162,20290162,20290162,0.8,0.8022705182,0.8,TRUE,TRUE,TRUE
+"power",20,0.5,2,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",163,20290163,20290163,0.3,0.3039593949,0.3,TRUE,TRUE,TRUE
+"power",20,0.5,8,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",164,20290164,20290164,0.3,0.304833501,0.3,TRUE,TRUE,TRUE
+"power",40,0.5,2,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",165,20290165,20290165,0.3,0.3039593949,0.3,TRUE,TRUE,TRUE
+"power",40,0.5,8,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",166,20290166,20290166,0.3,0.304833501,0.3,TRUE,TRUE,TRUE
+"power",100,0.5,2,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",167,20290167,20290167,0.3,0.3039593949,0.3,TRUE,TRUE,TRUE
+"power",100,0.5,8,1.5,"gamma",1.5,1.5,0.3,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",168,20290168,20290168,0.3,0.304833501,0.3,TRUE,TRUE,TRUE
+"power, alloc 2:1",20,0.666666666666667,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",169,20290169,20290169,0.5,0.5045657301,0.5,TRUE,TRUE,TRUE
+"power, unequal heterogeneity, experimental 0.5",20,0.5,8,1.5,"gamma",0.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",170,20290170,20290170,0.5,0.5046937268,0.5,TRUE,TRUE,TRUE
+"power, unequal dropout",20,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",171,20290171,20290171,0.5,0.4530591017,0.47163120567,TRUE,TRUE,TRUE
+"power, alloc 2:1",40,0.666666666666667,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",172,20290172,20290172,0.5,0.5045657301,0.5,TRUE,TRUE,TRUE
+"power, unequal heterogeneity, experimental 0.5",40,0.5,8,1.5,"gamma",0.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",173,20290173,20290173,0.5,0.5046937268,0.5,TRUE,TRUE,TRUE
+"power, unequal dropout",40,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",174,20290174,20290174,0.5,0.4530591017,0.47163120567,TRUE,TRUE,TRUE
+"power, event dependence",20,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,1,0,TRUE,15000,"sim",175,20290175,20290175,0.477782722,0.481086016568429,0.477782722,TRUE,TRUE,TRUE
+"power, refractory period",20,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0.02,TRUE,15000,"sim",176,20290176,20290176,0.5705231567,0.573271925996133,0.5705231567,TRUE,TRUE,TRUE
+"power, terminal event",20,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0.3,0,0,TRUE,15000,"sim",177,20290177,20290177,0.5,0.501057575210743,0.5,TRUE,TRUE,TRUE
+"power, event dependence",40,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,1,0,TRUE,15000,"sim",178,20290178,20290178,0.477782722,0.481086016568429,0.477782722,TRUE,TRUE,TRUE
+"power, refractory period",40,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0.02,TRUE,15000,"sim",179,20290179,20290179,0.5705231567,0.573271925996133,0.5705231567,TRUE,TRUE,TRUE
+"power, terminal event",40,0.5,8,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0.3,0,0,TRUE,15000,"sim",180,20290180,20290180,0.5,0.501057575210743,0.5,TRUE,TRUE,TRUE
+"unequal dropout, constant baseline",20,0.5,8,1,"gamma",1.5,1.5,1,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",181,20290181,20290181,1,1,1,TRUE,TRUE,TRUE
+"sparse events m 0.5, alloc 3:1",20,0.75,0.5,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",182,20290182,20290182,1,1,1,TRUE,TRUE,TRUE
+"unequal dropout, constant baseline",40,0.5,8,1,"gamma",1.5,1.5,1,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",183,20290183,20290183,1,1,1,TRUE,TRUE,TRUE
+"sparse events m 0.5, alloc 3:1",40,0.75,0.5,1.5,"gamma",1.5,1.5,1,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",184,20290184,20290184,1,1,1,TRUE,TRUE,TRUE
+"power, unequal dropout, constant baseline",20,0.5,8,1,"gamma",1.5,1.5,0.5,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",185,20290185,20290185,0.5,0.5,0.5,TRUE,TRUE,TRUE
+"power, sparse events m 0.5, alloc 3:1",20,0.75,0.5,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",186,20290186,20290186,0.5,0.5021079461,0.5,TRUE,TRUE,TRUE
+"power, unequal dropout, constant baseline",40,0.5,8,1,"gamma",1.5,1.5,0.5,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",187,20290187,20290187,0.5,0.5,0.5,TRUE,TRUE,TRUE
+"power, sparse events m 0.5, alloc 3:1",40,0.75,0.5,1.5,"gamma",1.5,1.5,0.5,0.3,0.3,"uniform","none",0,0,0,TRUE,15000,"sim",188,20290188,20290188,0.5,0.5021079461,0.5,TRUE,TRUE,TRUE
+"crude-null diagnostic, unequal dropout",20,0.5,8,1.5,"gamma",1.5,1.5,1.0601503759,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",189,20290189,20290189,1.0601503759,0.9455176902,1,TRUE,TRUE,TRUE
+"crude-null diagnostic, unequal dropout",40,0.5,8,1.5,"gamma",1.5,1.5,1.0601503759,0.5,0.1,"uniform","none",0,0,0,TRUE,15000,"sim",190,20290190,20290190,1.0601503759,0.9455176902,1,TRUE,TRUE,TRUE

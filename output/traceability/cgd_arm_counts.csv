@@ -1,0 +1,5 @@
+"arm","patients","events","patients_with_events","overlapping_events","patients_with_overlapping_events","squared_tail_limit","data"
+"placebo",65,56,30,56,30,19.1219512195122,"full trial"
+"interferon gamma",63,20,14,20,14,11.7647058823529,"full trial"
+"placebo",15,18,7,18,7,4.37837837837838,"subsample of 30"
+"interferon gamma",15,3,3,3,3,3,"subsample of 30"

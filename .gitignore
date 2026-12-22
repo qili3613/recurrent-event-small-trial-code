@@ -1,0 +1,10 @@
+native/*.o
+native/*.so
+native/*.dll
+output/production_v7/chunks/
+output/production_v7/audit_main_parts/
+output/production_v7/audit_extension_parts/
+Rplots.pdf
+.Rhistory
+.RData
+output/production_v7/audit_progress.csv

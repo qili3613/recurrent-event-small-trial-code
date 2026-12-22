@@ -1,0 +1,5 @@
+"data","arm","patients","events","years"
+"full trial","placebo",65,56,50.715947980835
+"full trial","interferon gamma",63,20,51.8904859685147
+"subsample of 30","placebo",15,18,12.2053388090349
+"subsample of 30","interferon gamma",15,3,12.4024640657084
