@@ -7,7 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-7882-1319"
     affiliation: "University of Sydney"
 license: MIT
-version: 1.0.0
+version: 1.0.1
 repository-code: "https://github.com/qili3613/recurrent-event-small-trial-code"
 keywords:
   - recurrent events

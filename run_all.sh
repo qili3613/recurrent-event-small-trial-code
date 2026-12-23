@@ -6,6 +6,7 @@ T=output/traceability
 mkdir -p "$T"
 Rscript scripts/00_build_native.R
 Rscript tests/test_fixtures.R | tee "$T/test_fixtures.out"
+Rscript tests/test_fixtures_v4.R | tee "$T/test_fixtures_v4.out"
 bash scripts/01_run_main.sh
 bash scripts/02_decide_stage1.sh
 bash scripts/03_run_extension.sh
@@ -28,3 +29,7 @@ Rscript scripts/18_design_bound.R | tee "$T/design_bound.out"
 Rscript scripts/19_two_finite_pieces.R | tee "$T/check_two_finite.out"
 Rscript scripts/20_scenario101_diagnostic.R | tee "$T/check_cell101.out"
 Rscript scripts/21_scenario101_replay.R | tee "$T/replay_cell101.out"
+
+newdir=$(mktemp -d "$T/rebuilt.XXXXXXXX")
+python3 scripts/23_supplements.py "$newdir" --check
+echo "Rebuilt supplementary files under $newdir"

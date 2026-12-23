@@ -1,7 +1,10 @@
 suppressPackageStartupMessages(library(here))
 source(here("R", "functions3.R"))
 z <- qnorm(0.975)
-ok <- function(lab, cond) cat(sprintf("%-75s %s\n", lab, if (isTRUE(cond)) "PASS" else "FAIL"))
+ok <- function(lab, cond) {
+  if (!isTRUE(cond)) stop("Fixture failed: ", lab)
+  cat(sprintf("%-75s PASS\n",lab))
+}
 d <- make_complete(c(2, 1, 0), c(3, 1, 1)); d$t[] <- rep(c(0.3, 0.6), length.out = length(d$t))
 dsplit <- d; dsplit$t <- dsplit$t + seq_along(dsplit$t) * 1e-9
 ok("tied events: score at b = 0.3 equals untied version with same risk sets", abs(T_at(d, 0.3) - T_at(dsplit, 0.3)) < 1e-6)

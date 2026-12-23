@@ -13,3 +13,7 @@ print(exp(s$comps[, c("lower", "upper")]))
 cat("bhat ratio", exp(s$bhat), "\n")
 for (r in c(0.01, 0.05, 0.2, 1, 10)) cat("ratio", r, "T", T_at(d, log(r)), "\n")
 cat("tails", s$tails, "\n")
+ends <- exp(s$comps[,c("lower","upper"),drop=FALSE])
+stopifnot(s$type=="disconnected", nrow(ends)==2L,
+  max(abs(as.numeric(as.matrix(ends))-c(0.032481931,0.337188215,0.108523255,4.378862349)))<1e-6,
+  abs(T_at(d,log(0.2)))>z, abs(T_at(d,0))<z)

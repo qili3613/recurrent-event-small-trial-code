@@ -11,4 +11,8 @@ ic <- interval_cells(g)
 iv <- p[p$cell %in% ic & p$method %in% rule$interval_methods,]
 print(aggregate(cbind(cover_given_avail,single_bounded)~method,iv,function(v) round(c(min=min(v),max=max(v)),4)))
 br <- p[p$cell %in% broader_cells(g) & p$method %in% c(5,6,11),]
-print(aggregate(rej_two~method,br,function(v) round(c(min=min(v),max=max(v),n_out=sum(v>0.065|v<0.035)),4)))
+print(do.call(rbind,lapply(split(br,br$method), function(d)
+  data.frame(method=d$method[1], min_two=min(d$rej_two), max_two=max(d$rej_two),
+    below_band=sum(d$rej_two<rule$conservative_below),
+    above_band=sum(d$rej_two>rule$two_sided_max),
+    failed_size=sum(!pass_size(d)), passed_size=sum(pass_size(d))))))

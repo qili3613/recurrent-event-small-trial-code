@@ -12,5 +12,5 @@
   "license": "MIT",
   "access_right": "open",
   "keywords": ["recurrent events", "robust score test", "small samples", "rate ratio", "rare diseases"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

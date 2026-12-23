@@ -9,19 +9,20 @@ The study compares 19 tests and intervals for the rate ratio of recurrent events
 - R 4.3.3
 - R packages, as used for the paper (see R_versions.txt): survival 3.5.8, MASS 7.3.60.0.1, brglm2 0.9.2, sandwich 3.1.0, here 1.0.1, digest 0.6.34, gmp 0.7.4 and ggplot2 3.4.4. The package parallel comes with R.
 - A C++ compiler that `R CMD SHLIB` can use (Rtools on Windows, the Xcode command line tools on macOS, g++ on Linux). The compiled score routine in native/gapfast.cpp is built by scripts/00_build_native.R.
+- Python 3 (standard library only) and the shell tools cmp and mktemp, used by the checks.
 - The simulation scripts use forked processes (`parallel::mclapply`), so the full simulation runs on Linux or macOS.
 
 ## How to run
 
 All scripts are run from the repository root. Paths are set with `here::here()`, so the repository can sit in any folder.
 
-Quick check, about 20 seconds:
+Quick check, under a minute:
 
 ```
 bash run_checks.sh
 ```
 
-This builds the compiled routine, runs the unit tests in tests/test_fixtures.R (12 checks, all should print PASS), rebuilds the summary tables, the adjusted-analysis table, the extension record and the 4 figures from the stored results, reruns the two-piece score set example, and finishes with "All regenerated tables match the stored tables".
+This works in a temporary copy of the repository, so the stored files are never overwritten. It builds the compiled routine, runs the 12 unit tests in tests/test_fixtures.R and the 28 fixed test cases in tests/test_fixtures_v4.R, rebuilds the summary tables, the adjusted-analysis table and the extension record from the stored results, compares each with the stored file byte by byte, rebuilds the 2 published supplement CSV files (Tables S5 and S9) and compares them in the same way, redraws the 4 figures, and reruns the two-piece score set example with its endpoints checked. Any failure stops the script with a nonzero exit status. A successful run ends with "Matched 8 regenerated CSVs and both publication exports". Table S9 is rebuilt from the stored paired differences, because regenerating those needs the trial-level files, and the figures are checked for existence only.
 
 Full reproduction from nothing:
 
@@ -43,7 +44,7 @@ Scripts 01 to 04 and 08 to 10 and 21 read or write the trial-level result files 
 | 03_run_extension.sh | output/production_v7/chunks/extension, chunk_log_extension.csv, scenario_grid_extension.csv | Extension stage for the 8 triggered decision scenarios |
 | 04_decide_final.sh | decide_final.out, decision_stream.rds | Final prespecified decision, Table 2 |
 | 05_audit.R | audit_main.csv, audit_extension.csv and .out files | Independent recomputation audit, Supplement S3 and S7 |
-| 06_final_summary.R | printed summary | Decision summary in Sections 3.2 and 3.3 |
+| 06_final_summary.R | printed summary | Decision summary in Sections 3.2 and 3.3, with counts below the size band, above it and failing the size rule shown separately |
 | 07_results_tables.R | pooled_all.csv, table_decision_cells.csv, table_broader_size.csv, broader_failures_recommended.csv, table_intervals.csv, table_power.csv | Tables 2 to 4, Supplement Tables S4 and S5 |
 | 08_paired_power.R | paired_power_differences.csv | Supplement Tables S6 and S9 |
 | 09_geometry_tally.R | score_geometry_by_cell.csv, geometry_tally.out | Score set shapes, Figure 3, Supplement S4 |
@@ -60,6 +61,7 @@ Scripts 01 to 04 and 08 to 10 and 21 read or write the trial-level result files 
 | 20_scenario101_diagnostic.R | output/traceability/check_cell101.out | 20,000 independent trials for scenario 101, Supplement S7 |
 | 21_scenario101_replay.R | output/traceability/replay_cell101.out | Replay of a stored block of scenario 101, Supplement S7 |
 | 22_compare_runs.R | output/traceability/run1_vs_run2_chunks.csv | Comparison of the 421 blocks shared by the stopped first run and the final run, Supplement S3 |
+| 23_supplements.py | supplementary_table_S5_all_results.csv and supplementary_table_S9_paired_power.csv in a chosen folder | Supplement Tables S5 and S9, rebuilt from pooled_all.csv, the scenario grid and paired_power_differences.csv |
 
 Tables named in the Output column are written to output/production_v7/tables unless another folder is given. The files supplementary_table_S5_all_results.csv and supplementary_table_S9_paired_power.csv in that folder are the supplement tables as published, built from these tables.
 
